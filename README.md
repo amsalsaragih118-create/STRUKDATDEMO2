@@ -1,4 +1,4 @@
-# Navigator Multi-Tujuan
+# Tujuan
 
 Aplikasi web peta interaktif untuk mensimulasikan dan membandingkan rute perjalanan multi-tujuan pada titik lokasi tetap (fixed position) antara urutan kunjungan awal dan algoritma Greedy (Nearest Neighbor).
 
