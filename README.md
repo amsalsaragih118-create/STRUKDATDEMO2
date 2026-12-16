@@ -14,3 +14,6 @@ Aplikasi web peta interaktif untuk mensimulasikan dan membandingkan rute perjala
 1. Buka tautan demo di atas atau jalankan file `index.html` melalui browser.
 2. Beralih antara mode **Sesuai urutan** dan **Otomatis (Greedy)** untuk membandingkan rute serta selisih jaraknya.
 3. Tekan tombol **Simulasi Perjalanan** untuk menjalankan animasi kurir di peta.
+
+## Link Video Simulasi
+https://drive.google.com/file/d/16eNZUtOAira5vHDu44TwRn1XcGrbd4mG/view?usp=drive_link, https://drive.google.com/file/d/1zktY8UauHQmPVPAs_n0qzo6qDzyUs5t2/view?usp=drive_link
