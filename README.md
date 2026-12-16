@@ -16,4 +16,4 @@ Aplikasi web peta interaktif untuk mensimulasikan dan membandingkan rute perjala
 3. Tekan tombol **Simulasi Perjalanan** untuk menjalankan animasi kurir di peta.
 
 ## Link Video Simulasi
-https://drive.google.com/file/d/16eNZUtOAira5vHDu44TwRn1XcGrbd4mG/view?usp=drive_link, https://drive.google.com/file/d/1zktY8UauHQmPVPAs_n0qzo6qDzyUs5t2/view?usp=drive_link
+https://drive.google.com/file/d/16eNZUtOAira5vHDu44TwRn1XcGrbd4mG/view?usp=drive_link
